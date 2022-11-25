@@ -36,8 +36,8 @@ A ideia nasceu para o projeto final da Disciplina de Linguagem de Programação 
 
 13. Ao informar o nro 1, no caso deste teste, somente com o Filé Mignon e Cebola, será retornada a receita completa de Filé Mignon Acebolado.
 
-## Naveguem pelos demais menus. Nas listagens você encontrará receitas livres de lactose ou glúten, ou ambos, além de sugestões de acordo com as habilidades da nossa querida Jane Doe, usuária cadastrada para testes, que detém 2 estrelas na cozinha, ainda uma pequena padawan.
+#### Naveguem pelos demais menus. Nas listagens você encontrará receitas livres de lactose ou glúten, ou ambos, além de sugestões de acordo com as habilidades da nossa querida Jane Doe, usuária cadastrada para testes, que detém 2 estrelas na cozinha, ainda uma pequena padawan.
 
-## Espero que vocês tenham gostado, podem entrar em contato à vontade ou deixar uma estrelinha e/ou um like.
+#### Espero que vocês tenham gostado, podem entrar em contato à vontade ou deixar uma estrelinha e/ou um like.
 
-### Há planos para novas implementações, integração com banco de dados, criação de interface de usuário e tudo mais que a criatividade permitir! Mas, tudo ao decorrer do curso, visto que, assim como a Jane, eu sou um pequeno padawan no que tange à programação. 
+##### Há planos para novas implementações, integração com banco de dados, criação de interface de usuário e tudo mais que a criatividade permitir! Mas, tudo ao decorrer do curso, visto que, assim como a Jane, eu sou um pequeno padawan no que tange à programação. 
